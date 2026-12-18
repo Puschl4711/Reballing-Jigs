@@ -11,3 +11,6 @@ as of now there are jigs for:<br>
 -PS5 APU<br>
 -XBOX Series X APU<br>
 -PS3 RSX<br>
+
+the original GPU jig files can be found here:<br>
+https://www.thingiverse.com/thing:7064934
